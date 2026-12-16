@@ -36,38 +36,34 @@ export default function OurClubs() {
       title: "“Lets talk about it”",
       subtitle: <>Розмовний клуб для підлітків</>,
       href: "teenagersClub",
-      titleCard: "Онлайн",
-      time: "90",
-      cost: "350",
+      titleCard: "Онлайн / Офлайн",
+      time: "60",
+      cost: "550",
       count: "10",
       extraText:
-        "Для власників Standard та Smart пакетів розмовний клуб безкоштовний.",
+        "Для власників Smart пакетів розмовний клуб безкоштовний.",
     },
     {
       title: "“ Англійська майстерня Cut and Talk”",
       subtitle: <>Розмовний арт-крафт клуб для дітей 1-4 класів</>,
       href: "schoolchildrenClub",
-      titleCard: "Офлайн",
+      titleCard: "Онлайн / Офлайн",
       time: "60",
-      cost: "450",
+      cost: "550",
       count: "10",
       extraText:
-        "Для власників Standard та Smart пакетів розмовний клуб безкоштовний.",
+        "Для власників Smart пакетів розмовний клуб безкоштовний.",
     },
     {
       title: "“Inspiration Time”",
       subtitle: <>Розмовний клуб для дорослих</>,
       href: "forAdultsClub",
-      titleCard: "Онлайн",
-      time: "90",
-      cost: "350",
+      titleCard: "Онлайн / Офлайн",
+      time: "60",
+      cost: "550",
       count: "10",
-      extraText: "Для власників  Smart пакету розмовний клуб безкоштовний.",
+      extraText: "Для власників Smart пакетів розмовний клуб безкоштовний.",
     },
-    // {
-    //     title:"“Key Grammar”",
-    //     subtitle:<>Граматичний клуб <br /> для підлітків</>
-    // }
   ];
 
   return (

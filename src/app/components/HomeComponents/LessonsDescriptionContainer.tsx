@@ -3,7 +3,6 @@ import "./styles/LessonsDescriptionContainer.css"; // Використовуєм
 import HighlightedText from "./styledComponents/HighlightedText";
 import Image from "next/image"; // Імпортуємо Image з next/image для оптимізації зображень
 import HighlightedTextWithDots from "./styledComponents/HighlightedTextWithDots";
-import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 export default function LessonsDescriptionContainer() {
   const listOfDescriptionText = [
@@ -20,14 +19,10 @@ export default function LessonsDescriptionContainer() {
       ніж теоритично і дуууже креативно
     </>,
     <>
-      Кожен студент отримує доступ до{" "}
-      <HighlightedText colorBack="#FDECB0">онлайн платформи</HighlightedText> з
-      усіма матеріалами та{" "}
-      <HighlightedText colorBack="#FDECB0">завданнями курсу</HighlightedText>
-    </>,
-    <>
-      <HighlightedText colorBack="#A0BFBD80">Використовуємо ШI</HighlightedText>{" "}
-      (штучний інтелект) для персоналізованого навчання та швидкого прогресу!
+      Навчання супроводжується доступом до{" "}
+      <HighlightedText colorBack="#FDECB0">онлайн-платформи</HighlightedText>,
+      де зібрані всі матеріали та{" "}
+      <HighlightedText colorBack="#FDECB0">завдання курсу</HighlightedText>
     </>,
     <>
       Використовуємо{" "}
@@ -36,18 +31,17 @@ export default function LessonsDescriptionContainer() {
       </HighlightedText>
     </>,
     <>
-      <HighlightedText colorBack="#AE88AD80">Групові заняття</HighlightedText>{" "}
-      (8-10 учнів)
+      <HighlightedText colorBack="#AE88AD80">Групові заняття</HighlightedText>:{" "}
+      4-8 учнів
     </>,
     <>
-      <HighlightedText colorBack="#FDECB0">Міні-групи</HighlightedText> (3-4)
+      <HighlightedText colorBack="#FDECB0">Міні-групи</HighlightedText>: 2–3
+      учні
     </>,
     <>Iндивідуальні заняття</>,
     <>
-      <HighlightedText colorBack="#AE88AD80">
-        Відстежуємо прогрес
-      </HighlightedText>{" "}
-      за допомогою конструктивного фідбеку та тестів
+      <HighlightedText colorBack="#AE88AD80">Проводимо тести</HighlightedText>,
+      щоб оцінити знання та побачити результати навчання
     </>,
     <>
       <HighlightedText colorBack="#A0BFBD80">Офлайн</HighlightedText> та{" "}

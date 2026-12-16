@@ -42,7 +42,7 @@ export default function ContainerStudyingLinksType2() {
         text: <>Підготовка до міжнародних іспитів Cambridge Exams</>,
         link: "/prepareForExams#prepare-for-exams",
         description:
-          "У 2021 році New Study Line стала офіційним підготовчим центром Cambridge Assessment English І тепер ми професійно готуємо до таких іспитів: </br> A1 KEY (KET)+ for schools </br> B1 Preliminary (PET)+for schools </br> B2 First (FCE)+ for schools </br> C1 Advanced (CAE) </br> C2 Proficiency",
+          "New Study Line — офіційний підготовчий центр Cambridge English з 2021 року та авторизований партнер екзаменаційного центру. Готуємо до: A2 Key (KET) for Schools, B1 Preliminary (PET)+for schools, B2 First (FCE)+ for schools, C1 Advanced (CAE), IELTS.",
       },
     ],
     [

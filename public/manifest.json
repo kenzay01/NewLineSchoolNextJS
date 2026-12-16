@@ -1,7 +1,7 @@
 {
-  "name": "New Study Line - Школа англійської мови",
+  "name": "New Study Line — школа англійської",
   "short_name": "New Study Line",
-  "description": "Офіційний підготовчий центр Cambridge Assessment English. Навчання англійської мови для дітей, підлітків та дорослих.",
+  "description": "Школа англійської в Борисполі та онлайн. Офіційний підготовчий центр Cambridge English. Курси від 340 грн.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
@@ -21,4 +21,4 @@
   "lang": "uk",
   "dir": "ltr",
   "orientation": "portrait-primary"
-} 
+}

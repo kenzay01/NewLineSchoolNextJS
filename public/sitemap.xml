@@ -1,45 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://schemas.openxmlformats.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://newstudyline.com/</loc>
-    <lastmod>2024-03-20</lastmod>
+    <loc>https://newstudyline.com.ua/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://newstudyline.com/forAdults</loc>
-    <lastmod>2024-03-20</lastmod>
+    <loc>https://newstudyline.com.ua/forAdults</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://newstudyline.com/forSchoolchildren</loc>
-    <lastmod>2024-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://newstudyline.com/ourClubs</loc>
-    <lastmod>2024-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://newstudyline.com/blog</loc>
-    <lastmod>2024-03-20</lastmod>
-    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://newstudyline.com/blog/how-to-learn-words</loc>
-    <lastmod>2024-03-20</lastmod>
+    <loc>https://newstudyline.com.ua/forSchoolchildren</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://newstudyline.com.ua/prepareForExams</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://newstudyline.com.ua/ourClubs</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://newstudyline.com.ua/prepareForEvi</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://newstudyline.com/blog/english-for-kids</loc>
-    <lastmod>2024-03-20</lastmod>
+    <loc>https://newstudyline.com.ua/blog</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://newstudyline.com.ua/blog/how-to-learn-words</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-</urlset> 
+  <url>
+    <loc>https://newstudyline.com.ua/blog/how-to-overcome-language-barrier</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

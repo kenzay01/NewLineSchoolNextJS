@@ -29,7 +29,7 @@ const AdultsAboutLessons = () => {
         <>
           {isMobile ? (
             <HighlightedText colorBack="#BFA0BEB2" colorText="#ffffff">
-              A1 - Elementery.
+              A1 (ELEMENTARY)
             </HighlightedText>
           ) : (
             <HighlightedTextWithDots
@@ -39,7 +39,7 @@ const AdultsAboutLessons = () => {
               widthDots={isMobile ? 8 : 8}
               widthBorder={isMobile ? 3 : 3}
             >
-              A1 - Elementery.
+              A1 (ELEMENTARY)
             </HighlightedTextWithDots>
           )}
           <br />
@@ -57,10 +57,10 @@ const AdultsAboutLessons = () => {
         </>
       ),
       details: {
-        duration: "6 місяців",
-        students: "до 10",
-        format: "онлайн або офлайн",
-        price: "410 грн",
+        duration: "10 місяців",
+        students: "до 8",
+        format: "онлайн / офлайн",
+        price: "340 грн",
       },
     },
     A2: {
@@ -95,10 +95,10 @@ const AdultsAboutLessons = () => {
         </>
       ),
       details: {
-        duration: "6 місяців",
-        students: "до 10",
-        format: "онлайн або офлайн",
-        price: "410 грн",
+        duration: "10 місяців",
+        students: "до 8",
+        format: "онлайн / офлайн",
+        price: "340 грн",
       },
     },
     B1: {
@@ -135,10 +135,10 @@ const AdultsAboutLessons = () => {
         </>
       ),
       details: {
-        duration: "6 місяців",
-        students: "до 10",
-        format: "онлайн або офлайн",
-        price: "410 грн",
+        duration: "10 місяців",
+        students: "до 8",
+        format: "онлайн / офлайн",
+        price: "340 грн",
       },
     },
     B2: {
@@ -176,10 +176,10 @@ const AdultsAboutLessons = () => {
         </>
       ),
       details: {
-        duration: "6 місяців",
-        students: "до 10",
-        format: "онлайн або офлайн",
-        price: "410 грн",
+        duration: "10 місяців",
+        students: "до 8",
+        format: "онлайн / офлайн",
+        price: "340 грн",
       },
     },
     C1: {
@@ -187,7 +187,7 @@ const AdultsAboutLessons = () => {
         <>
           {isMobile ? (
             <HighlightedText colorBack="#BFA0BEB2" colorText="#ffffff">
-              C1 –Advanced.
+              C1 – Advanced.
             </HighlightedText>
           ) : (
             <HighlightedTextWithDots
@@ -197,7 +197,7 @@ const AdultsAboutLessons = () => {
               widthDots={isMobile ? 8 : 8}
               widthBorder={isMobile ? 3 : 3}
             >
-              C1 –Advanced.
+              C1 – Advanced.
             </HighlightedTextWithDots>
           )}
           <br />
@@ -215,10 +215,10 @@ const AdultsAboutLessons = () => {
         </>
       ),
       details: {
-        duration: "6 місяців",
-        students: "до 10",
-        format: "онлайн або офлайн",
-        price: "410 грн",
+        duration: "10 місяців",
+        students: "до 8",
+        format: "онлайн / офлайн",
+        price: "340 грн",
       },
     },
   };
@@ -249,7 +249,7 @@ const AdultsAboutLessons = () => {
           <strong>Формат:</strong> {details.format}
         </p>
         <p>
-          <strong>Вартість (90 хв):</strong> від {details.price}
+          <strong>Вартість:</strong> від {details.price} (60 хв)
         </p>
       </>
     );

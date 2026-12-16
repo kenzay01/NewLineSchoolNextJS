@@ -1,16 +1,16 @@
 User-agent: *
 Allow: /
-Sitemap: https://newstudyline.com/sitemap.xml
+Allow: /blog/
+Allow: /forAdults/
+Allow: /forSchoolchildren/
+Allow: /prepareForExams/
+Allow: /prepareForEvi/
+Allow: /ourClubs/
 
-# Забороняємо індексацію адміністративних сторінок
 Disallow: /admin/
 Disallow: /api/
 Disallow: /_next/
 Disallow: /static/
+Disallow: /testPage/
 
-# Дозволяємо індексацію всіх інших сторінок
-Allow: /blog/
-Allow: /forAdults/
-Allow: /forSchoolchildren/
-Allow: /ourClubs/
-Allow: /testPage/ 
+Sitemap: https://newstudyline.com.ua/sitemap.xml

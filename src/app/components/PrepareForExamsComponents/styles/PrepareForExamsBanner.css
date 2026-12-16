@@ -50,6 +50,36 @@
   border-radius: 18px;
   text-transform: uppercase;
 }
+.prepare-for-exams-banner-formats {
+  margin-top: 12px;
+  padding: 16px 18px;
+  background-color: #ae88ad;
+  border-radius: 18px;
+  color: #ffffff;
+  font-family: Steppe;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 22px;
+}
+.prepare-for-exams-banner-formats-title {
+  font-family: Unbounded;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 22px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.prepare-for-exams-banner-formats p {
+  margin: 0 0 6px;
+}
+.prepare-for-exams-banner-formats-price {
+  margin-top: 10px !important;
+  font-family: SteppeBold;
+}
+.prepare-for-exams-banner-formats-price span {
+  font-family: Unbounded;
+  font-weight: 700;
+}
 .prepare-for-exams-banner-mid {
   /* flex: 3; */
   width: 520px;
@@ -155,6 +185,14 @@
     width: 100%;
     font-size: 12px;
     line-height: 18px;
+  }
+  .prepare-for-exams-banner-formats {
+    font-size: 13px;
+    line-height: 20px;
+    padding: 12px 14px;
+  }
+  .prepare-for-exams-banner-formats-title {
+    font-size: 14px;
   }
   .prepare-for-exams-combine-mobile {
     order: 2;

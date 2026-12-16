@@ -11,23 +11,23 @@ const OurClubsInfoHeader = () => {
   const clubOptions = [
     {
       title: "Для підлітків",
-      isOnline: "Онлайн",
-      duration: "90 хв",
-      price: "330 грн",
+      isOnline: "Онлайн / Офлайн",
+      duration: "60 хв",
+      price: "550 грн",
       href: "/ourClubs#teenagersClub",
     },
     {
       title: "Для 1-4 класів",
-      isOnline: "Онлайн",
+      isOnline: "Онлайн / Офлайн",
       duration: "60 хв",
-      price: "450 грн",
+      price: "550 грн",
       href: "/ourClubs#schoolchildrenClub",
     },
     {
       title: "Для дорослих",
-      isOnline: "Онлайн",
-      duration: "90 хв",
-      price: "330 грн",
+      isOnline: "Онлайн / Офлайн",
+      duration: "60 хв",
+      price: "550 грн",
       href: "/ourClubs#forAdultsClub",
     },
   ];

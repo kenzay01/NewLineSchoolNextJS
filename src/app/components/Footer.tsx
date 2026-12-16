@@ -55,13 +55,17 @@ export default function Footer({ background }: { background: boolean }) {
           <div className="footer-info-contacts">
             <h1>КОНТАКТИ</h1>
             <h2>+38 (067) 71 49 862</h2>
-            <h2>nnewstudyline@gmail.com</h2>
+            <h2>
+              <a href="mailto:nnewstudyline@gmail.com">
+                nnewstudyline@gmail.com
+              </a>
+            </h2>
           </div>
           <div className="footer-info-socials">
             <a href="https://www.instagram.com/new_study_line?igsh=MXJ1aW5xemt5OHdtcg%3D%3D&utm_source=qr">
               <FaInstagram className="footer-info-socials-icon" />
             </a>
-            <a href="https://www.tiktok.com/@new_study_line?_t=ZM-8vRUnOb0yud&_r=1">
+            <a href="https://www.tiktok.com/@new_line_school">
               <FaTiktok className="footer-info-socials-icon" />
             </a>
             <a href="https://t.me/new_line_school_boryspil">
@@ -81,11 +85,7 @@ export default function Footer({ background }: { background: boolean }) {
         <img src="/assets/logo_white_back.png" alt="Logo" />
       </a>
       <div className="footer-copyright">
-        <a
-          href="https://telebots.site/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a href="https://telebots.site/" target="_blank" rel="noopener noreferrer">
           Created by Telebots
         </a>
       </div>

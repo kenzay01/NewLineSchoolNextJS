@@ -41,6 +41,13 @@
 .footer-info-adress h1,
 .footer-info-adress h2,
 .footer-info-contacts h1,
+.footer-info-contacts a {
+  color: inherit;
+  text-decoration: none;
+}
+.footer-info-contacts a:hover {
+  text-decoration: underline;
+}
 .footer-info-contacts h2,
 .footer-info-work-schedule-container h1,
 .footer-info-work-schedule-container h2 {

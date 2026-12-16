@@ -56,13 +56,13 @@ export default function SchoolchildrenBanner() {
     <div className="schoolchildren-banner-right-text-container">
       <div className="schoolchildren-banner-right-text">
         <div className="schoolchildren-banner-right-text-item">
-          Курс <span>9</span> місяців
+          Курс <span>10</span> місяців
         </div>
         <div className="schoolchildren-banner-right-text-item">
           Онлайн/Офлайн заняття
         </div>
-        <div className="schoolchildren-banner-right-text-item">
-          Одне заняття від <span>230</span> грн
+        <div className="schoolchildren-banner-right-text-item schoolchildren-banner-right-text-item-price">
+          Одне заняття від <span>340</span> грн
         </div>
       </div>
       <button

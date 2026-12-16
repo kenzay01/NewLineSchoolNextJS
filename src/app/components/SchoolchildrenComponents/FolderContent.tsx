@@ -110,16 +110,16 @@ export default function FolderContent({
             >
               <div className="expanded-folder-content-body-info-text">
                 <div className="expanded-folder-content-body-info-text-item">
-                  Курс - 9 місяців
+                  Курс – 10 місяців
                 </div>
                 <div className="expanded-folder-content-body-info-text-item">
-                  Дітей у групі- до 10
+                  Дітей у групі - до 8
                 </div>
                 <div className="expanded-folder-content-body-info-text-item">
-                  Формат- онлайн/офлайн
+                  Формат: онлайн / офлайн
                 </div>
                 <div className="expanded-folder-content-body-info-text-item">
-                  Вартість- від 230 грн 60 хв
+                  Вартість: від 340 грн (60 хв)
                 </div>
               </div>
               <div className="expanded-folder-content-body-info-btn-container">

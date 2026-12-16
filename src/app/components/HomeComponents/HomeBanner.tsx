@@ -58,6 +58,10 @@ export default function HomeMainBanner() {
         />
       </div>
 
+      <div className="home-main-banner-price">
+        Одне заняття від <span>340</span> грн
+      </div>
+
       <div className="home-main-banner-p">
         Школа англійської мови та офіційний{" "}
         {layoutForMainBanner === "mobile" ? null : <br />}

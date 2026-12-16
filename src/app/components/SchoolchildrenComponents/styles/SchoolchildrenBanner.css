@@ -9,10 +9,8 @@
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  align-items: flex-end;
   gap: 20px;
-  /* margin-right: 60px; */
-  position: relative;
+  margin-right: 60px;
 }
 .schoolchildren-banner-right-text-bottom {
   font-family: Unbounded;
@@ -20,8 +18,6 @@
   font-size: 14px;
   line-height: 20px;
   color: #ae88ad;
-  margin-top: 400px;
-  margin-left: 200px;
   text-transform: uppercase;
   display: flex;
   justify-content: flex-end;
@@ -39,7 +35,6 @@
   line-height: 70px;
   text-transform: uppercase;
   color: #ffffff;
-  z-index: 101;
 }
 .schoolchildren-banner-content-text-links {
   display: flex;
@@ -64,38 +59,17 @@
   color: #ffffff;
 }
 .schoolchildren-banner-right-img {
-  position: absolute;
   height: 350px;
-  width: 650px;
+  width: 530px;
   overflow: hidden;
   align-content: flex-start;
   margin-bottom: 10px;
-  top: 30px;
-  left: -100px;
 }
 .schoolchildren-banner-right-img img {
   height: 100%;
   width: 100%;
   object-fit: cover;
   border-radius: 13.6px;
-}
-.schoolchildren-banner-right-img::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  height: 100%;
-  width: 100%;
-  border-radius: 13.6px;
-  background: linear-gradient(
-    135deg,
-    rgba(0, 0, 0, 0.4) 0%,
-    rgba(0, 0, 0, 0.4) 0%,
-    rgba(0, 0, 0, 0.4) 0%,
-    rgba(0, 0, 0, 0) 80%
-  );
-  pointer-events: none; /* Щоб не блокувало взаємодію */
-  z-index: 1;
 }
 .schoolchildren-banner-right-text-container {
   display: flex;
@@ -127,6 +101,14 @@
 }
 .schoolchildren-banner-right-text span {
   font-family: SteppeBold;
+}
+.schoolchildren-banner-right-text-item-price {
+  display: inline-flex;
+  width: fit-content;
+  background-color: #fce696;
+  padding: 6px 12px 4px;
+  border-radius: 14px;
+  margin-top: 4px;
 }
 @media (max-width: 768px) {
   .schoolchildren-banner-container {
@@ -172,14 +154,12 @@
   .schoolchildren-banner-right-img {
     height: 250px;
     width: 100%;
-    position: static;
   }
   .schoolchildren-banner-right-text-container {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
     width: 100%;
-    padding: 0;
   }
   .schoolchildren-banner-right-text-btn {
     border-radius: 14px;
@@ -199,12 +179,8 @@
     font-weight: 800;
     color: #484848;
     text-transform: none;
-    font-size: 14px;
   }
   .schoolchildren-banner-right-text span {
     font-family: SteppeBold;
-  }
-  .schoolchildren-banner-right-img::before {
-    background: none;
   }
 }
