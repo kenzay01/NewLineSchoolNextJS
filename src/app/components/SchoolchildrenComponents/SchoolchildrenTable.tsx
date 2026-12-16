@@ -2,11 +2,16 @@ import "./styles/SchoolchildrenTable.css";
 import { motion } from "framer-motion";
 import { JSX } from "react";
 
+export type PlanColumn = {
+  name: string;
+  subtitle?: string;
+};
+
 export default function SchoolchildrenTable({
   plans,
   features,
 }: {
-  plans: string[];
+  plans: PlanColumn[];
   features: {
     name: string;
     values: (string | JSX.Element)[];
@@ -25,7 +30,14 @@ export default function SchoolchildrenTable({
           <tr>
             <th></th>
             {plans.map((plan, index) => (
-              <th key={index}>{plan}</th>
+              <th key={index}>
+                <div className="pricing-table-plan-name">{plan.name}</div>
+                {plan.subtitle ? (
+                  <div className="pricing-table-plan-subtitle">
+                    {plan.subtitle}
+                  </div>
+                ) : null}
+              </th>
             ))}
           </tr>
         </thead>

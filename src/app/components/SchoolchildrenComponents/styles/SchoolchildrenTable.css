@@ -1,6 +1,6 @@
 .table-container-tb {
   overflow-x: auto;
-  padding: 0 40px 0 0px;
+  padding: 0 40px 0 0;
   align-content: center;
 }
 
@@ -12,18 +12,21 @@
 
 .pricing-table th,
 .pricing-table td {
-  padding: 12px;
+  padding: 14px 12px;
   border: 1px dashed #ccc;
-  min-width: 130px;
+  min-width: 140px;
   font-family: Unbounded;
   color: #484848;
   font-size: 13px;
+  vertical-align: middle;
 }
+
 .pricing-table td h1,
 .pricing-table td h2 {
   font-size: 13px;
   font-weight: normal;
 }
+
 .pricing-table td h1 {
   text-decoration: underline;
   font-weight: 700;
@@ -32,117 +35,140 @@
 .pricing-table th {
   color: #fff;
   text-transform: uppercase;
+  border: none;
+  border-bottom: 1px dashed #ccc;
+  text-align: center;
 }
+
+.pricing-table-plan-name {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.pricing-table-plan-subtitle {
+  margin-top: 4px;
+  font-family: Steppe;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 16px;
+  text-transform: none;
+  opacity: 0.95;
+}
+
 .pricing-table th:nth-child(2) {
   background-color: rgb(194, 123, 160);
+  border-radius: 12px 12px 0 0;
 }
 
 .pricing-table th:nth-child(3) {
   background-color: rgb(255, 229, 153);
+  color: #484848;
+  border-radius: 12px 12px 0 0;
 }
 
 .pricing-table th:nth-child(4) {
-  background-color: rgba(160, 191, 189, 0.75);
+  background-color: rgb(121, 171, 169);
+  border-radius: 12px 12px 0 0;
 }
 
-.pricing-table th:nth-child(5) {
-  background-color: rgb(121, 171, 169);
+.pricing-table th:first-child {
+  background-color: #ffffff;
 }
 
 .pricing-table td {
   text-align: center;
   font-style: italic;
 }
-.pricing-table th:first-child {
-  background-color: #ffffff;
-}
-.pricing-table th {
-  border: none;
-  border-bottom: 1px dashed #ccc;
-  text-align: center;
-}
+
 .pricing-table td:first-child {
   text-align: left;
   border-left: none;
   font-style: normal;
+  font-weight: 500;
 }
+
 .withCheckMark,
 .withOutMark {
   width: 20px;
   height: 20px;
 }
+
 .withOutMark {
   color: #686868;
 }
+
 .pricing-table td .withCheckMark {
   margin-top: 2px;
   color: white;
   padding: 1px;
 }
+
 .pricing-table td:nth-child(2) .withCheckMark {
   border-radius: 50%;
   background-color: rgb(194, 123, 160);
   box-shadow: 0 0 0 4px rgb(194, 123, 160, 0.3);
 }
+
 .pricing-table td:nth-child(3) .withCheckMark {
   border-radius: 50%;
-  background-color: rgb(255, 229, 153);
-  box-shadow: 0 0 0 4px rgb(255, 229, 153, 0.3);
+  background-color: rgb(242, 196, 31);
+  box-shadow: 0 0 0 4px rgb(255, 229, 153, 0.55);
 }
+
 .pricing-table td:nth-child(4) .withCheckMark {
   border-radius: 50%;
-  background-color: rgba(160, 191, 189, 0.75);
-  box-shadow: 0 0 0 4px rgba(160, 191, 189, 0.3);
-}
-.pricing-table td:nth-child(5) .withCheckMark {
-  border-radius: 50%;
   background-color: rgb(121, 171, 169);
-  box-shadow: 0 0 0 4px rgb(121, 171, 169, 0.3);
+  box-shadow: 0 0 0 4px rgba(121, 171, 169, 0.35);
 }
-/* .withCheckMark {
-  color: #ae88ad;
-  padding: 2px;
-  border-radius: 50%;
-  background-color: black;
-  box-shadow: 0 0 0 3px rgb(174, 136, 173, 0.5);
-} */
+
+.pricing-table-cell-text {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 13px;
+  color: #484848;
+}
 
 @media (max-width: 768px) {
   .table-container-tb {
-    padding: 0px;
+    padding: 0;
   }
+
   .pricing-table th,
   .pricing-table td {
-    padding: 6px;
+    padding: 8px 6px;
     font-size: 11px;
-    max-width: 70px;
-    min-width: 70px;
+    max-width: 85px;
+    min-width: 85px;
   }
-  .pricing-table td h1,
-  .pricing-table td h2 {
-    font-size: 11px;
-    /* font-weight: normal; */
+
+  .pricing-table-plan-name {
+    font-size: 12px;
+    line-height: 16px;
   }
-  .pricing-table th {
-    border: none;
-    border-bottom: 1px dashed #ccc;
-    text-align: center;
+
+  .pricing-table-plan-subtitle {
+    font-size: 9px;
+    line-height: 12px;
   }
-  .pricing-table th:nth-child(3) {
-    padding-left: 0;
-  }
+
   .pricing-table td:first-child {
-    max-width: 75px;
-    min-width: 75px;
+    max-width: 90px;
+    min-width: 90px;
     height: auto;
     white-space: pre-wrap;
     word-break: break-word;
     hyphens: auto;
     font-size: 10px;
   }
+
   .withCheckMark,
   .withOutMark {
-    width: 18px;
-    height: 18px;
+    width: 16px;
+    height: 16px;
+  }
+
+  .pricing-table-cell-text {
+    font-size: 10px;
   }
 }

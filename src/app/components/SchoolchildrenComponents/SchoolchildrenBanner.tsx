@@ -62,7 +62,12 @@ export default function SchoolchildrenBanner() {
           Онлайн/Офлайн заняття
         </div>
         <div className="schoolchildren-banner-right-text-item schoolchildren-banner-right-text-item-price">
-          Одне заняття від <span>340</span> грн
+          <span className="schoolchildren-banner-price-label">
+            Одне заняття
+          </span>
+          <span className="schoolchildren-banner-price-value">
+            від <strong>340</strong> грн
+          </span>
         </div>
       </div>
       <button

@@ -36,56 +36,55 @@ export default function ForAdults() {
   }, [hash]);
   const withOut = <IoCloseSharp className="withOutMark" />;
   const withCheck = <IoMdCheckmark className="withCheckMark" />;
-  const plans = ["Start", "Standard", "Smart"];
+  const plans = [
+    { name: "Light", subtitle: "для старту" },
+    { name: "Standard", subtitle: "для стабільного прогресу" },
+    { name: "Smart", subtitle: "для максимального результату" },
+  ];
   const features = [
-    {
-      name: "",
-      values: [
-        <>
-          <h1>12 занять</h1>
-          <h2>1,5 місяць</h2>
-        </>,
-        <>
-          <h1>24 заняття</h1>
-          <h2>3 місяця</h2>
-        </>,
-        <>
-          <h1>48 занять</h1>
-          <h2>6 місяців</h2>
-        </>,
-      ],
-    },
     {
       name: "2 заняття на тиждень",
       values: [withCheck, withCheck, withCheck],
     },
     {
-      name: "Тести для відстежування прогресу",
+      name: "Домашні завдання",
+      values: [withCheck, withCheck, withCheck],
+    },
+    {
+      name: "Спільний чат з викладачем",
       values: [withCheck, withCheck, withCheck],
     },
     {
       name: "Доступ до онлайн-платформи з інтерактивними завданнями та матеріалами",
-      values: [withCheck, withCheck, withCheck],
-    },
-    {
-      name: "Відеоматеріали для пропущених занять",
       values: [withOut, withCheck, withCheck],
     },
     {
-      name: "Персоналізовані додаткові матеріали",
-      values: [withOut, withOut, withCheck],
+      name: "Відеопояснення від вчителя та аудіоматеріали",
+      values: [withOut, withCheck, withCheck],
+    },
+    {
+      name: "Щомісячний трекер прогресу",
+      values: [withOut, withCheck, withCheck],
+    },
+    {
+      name: "Індивідуальне заняття з викладачем",
+      values: [
+        withOut,
+        withOut,
+        <span key="smart-individual" className="pricing-table-cell-text">
+          1 р/місяць
+        </span>,
+      ],
     },
     {
       name: "Розмовні клуби",
-      values: [withOut, "1 р/місяць", "3 р/місяць"],
-    },
-    {
-      name: "Індивідуальні консультації",
-      values: [withOut, withOut, withCheck],
-    },
-    {
-      name: "Додаткові бонуси",
-      values: [withOut, "-3%", "-7%"],
+      values: [
+        withOut,
+        withOut,
+        <span key="smart-clubs" className="pricing-table-cell-text">
+          2 р/місяць
+        </span>,
+      ],
     },
   ];
 

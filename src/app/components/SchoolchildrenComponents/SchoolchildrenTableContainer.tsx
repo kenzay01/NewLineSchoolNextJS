@@ -1,38 +1,46 @@
 import "./styles/SchoolchildrenTableContainer.css";
 import HighlightedText from "../HomeComponents/styledComponents/HighlightedText";
-import SchoolchildrenTable from "./SchoolchildrenTable";
+import SchoolchildrenTable, { PlanColumn } from "./SchoolchildrenTable";
 import { motion } from "framer-motion";
 import { MdOutlineKeyboardDoubleArrowRight } from "react-icons/md";
 import { JSX } from "react";
-import { useParams, usePathname } from "next/navigation";
+
 export default function SchoolchildrenTableContainer({
   plans,
   features,
 }: {
-  plans: string[];
+  plans: PlanColumn[];
   features: {
     name: string;
     values: (string | JSX.Element)[];
   }[];
 }) {
-  const pathname = usePathname().split("/")[1];
-  const isAdult = pathname === "forAdults";
-
   return (
     <div className="table-container" id="price-table">
       <motion.div
-        className="table-container-title"
+        className="table-container-title-block"
         initial={{ opacity: 0, y: 75 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.75 }}
         viewport={{ once: true, amount: 0.2 }}
       >
-        <HighlightedText colorBack="#BFA0BEB2">Структура</HighlightedText>{" "}
-        навчання та{" "}
-        <HighlightedText colorBack="#BFA0BEB2">пропозиції</HighlightedText>
+        <div className="table-container-title">
+          <HighlightedText colorBack="#BFA0BEB2">Структура</HighlightedText>{" "}
+          навчання та{" "}
+          <HighlightedText colorBack="#BFA0BEB2">пропозиції</HighlightedText>
+        </div>
+        <p className="table-container-subtitle">
+          Один курс — три рівні підтримки.
+        </p>
       </motion.div>
+
       <SchoolchildrenTable plans={plans} features={features} />
-      {/* {isAdult || ( */}
+
+      <div className="table-container-note">
+        Обирайте, скільки підтримки вам потрібно: що вищий пакет, то швидший
+        результат.
+      </div>
+
       <div className="table-container-button-container">
         <p>Запишіться на пробне заняття</p>
         <MdOutlineKeyboardDoubleArrowRight className="table-container-button-container-icon" />
@@ -53,7 +61,6 @@ export default function SchoolchildrenTableContainer({
           Записатися
         </button>
       </div>
-      {/* )} */}
     </div>
   );
 }

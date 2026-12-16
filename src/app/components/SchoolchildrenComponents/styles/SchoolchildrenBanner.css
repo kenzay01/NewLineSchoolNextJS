@@ -93,22 +93,52 @@
 .schoolchildren-banner-right-text {
   display: flex;
   flex-direction: column;
+  gap: 8px;
   font-family: Steppe;
   font-weight: 800;
   color: #484848;
   text-transform: none;
   font-size: 18px;
 }
+.schoolchildren-banner-right-text-item {
+  line-height: 1.25;
+}
 .schoolchildren-banner-right-text span {
   font-family: SteppeBold;
 }
 .schoolchildren-banner-right-text-item-price {
   display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
   width: fit-content;
   background-color: #fce696;
-  padding: 6px 12px 4px;
-  border-radius: 14px;
-  margin-top: 4px;
+  border: 2px solid #ae88ad;
+  padding: 10px 14px 8px;
+  border-radius: 16px;
+  margin-top: 6px;
+  box-shadow: 0 4px 0 rgba(174, 136, 173, 0.25);
+}
+.schoolchildren-banner-price-label {
+  font-family: Unbounded !important;
+  font-weight: 600 !important;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #ae88ad;
+}
+.schoolchildren-banner-price-value {
+  font-family: SteppeBold !important;
+  font-size: 18px;
+  line-height: 24px;
+  color: #484848;
+}
+.schoolchildren-banner-price-value strong {
+  font-family: Unbounded;
+  font-weight: 700;
+  color: #ae88ad;
+  font-size: 22px;
 }
 @media (max-width: 768px) {
   .schoolchildren-banner-container {
@@ -175,12 +205,27 @@
   .schoolchildren-banner-right-text {
     display: flex;
     flex-direction: column;
+    gap: 6px;
     font-family: Steppe;
     font-weight: 800;
     color: #484848;
     text-transform: none;
+    font-size: 15px;
   }
   .schoolchildren-banner-right-text span {
     font-family: SteppeBold;
+  }
+  .schoolchildren-banner-right-text-item-price {
+    padding: 8px 12px 7px;
+  }
+  .schoolchildren-banner-price-label {
+    font-size: 11px;
+  }
+  .schoolchildren-banner-price-value {
+    font-size: 15px;
+    line-height: 20px;
+  }
+  .schoolchildren-banner-price-value strong {
+    font-size: 18px;
   }
 }

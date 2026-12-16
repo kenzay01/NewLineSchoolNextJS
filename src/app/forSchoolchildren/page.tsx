@@ -12,7 +12,6 @@ import "../styles/ForSchoolchildren.css";
 import HighlightedTextWithDots from "../components/HomeComponents/styledComponents/HighlightedTextWithDots";
 import HighlightedText from "../components/HomeComponents/styledComponents/HighlightedText";
 import SchoolchildrenTableContainer from "../components/SchoolchildrenComponents/SchoolchildrenTableContainer";
-import { title } from "process";
 export default function ForSchoolchildren() {
   const pathname = usePathname();
   const [hash, setHash] = useState("");
@@ -202,66 +201,56 @@ export default function ForSchoolchildren() {
 
   const withOut = <IoCloseSharp className="withOutMark" />;
   const withCheck = <IoMdCheckmark className="withCheckMark" />;
-  const plans = ["Start", "Standard", "Smart", "Smart+"];
+  const plans = [
+    { name: "Light", subtitle: "для старту" },
+    { name: "Standard", subtitle: "для стабільного прогресу" },
+    { name: "Smart", subtitle: "для максимального результату" },
+  ];
   const features = [
     {
-      name: "",
-      values: [
-        <>
-          <h1>8 занять</h1>
-          <h2>1 місяць</h2>
-        </>,
-        <>
-          <h1>24 заняття</h1>
-          <h2>3 місяця</h2>
-        </>,
-        <>
-          <h1>48 занять</h1>
-          <h2>6 місяців</h2>
-        </>,
-        <>
-          <h1>72 заняття</h1>
-          <h2>9 місяців</h2>
-        </>,
-      ],
-    },
-    {
       name: "2 заняття на тиждень",
-      values: [withCheck, withCheck, withCheck, withCheck],
+      values: [withCheck, withCheck, withCheck],
     },
     {
-      name: "Тести для відстежування прогресу",
-      values: [withCheck, withCheck, withCheck, withCheck],
+      name: "Домашні завдання",
+      values: [withCheck, withCheck, withCheck],
+    },
+    {
+      name: "Спільний чат з викладачем",
+      values: [withCheck, withCheck, withCheck],
     },
     {
       name: "Доступ до онлайн-платформи з інтерактивними завданнями та матеріалами",
-      values: [withCheck, withCheck, withCheck, withCheck],
+      values: [withOut, withCheck, withCheck],
     },
     {
-      name: "Відеоматеріали для пропущених занять",
-      values: [withOut, withCheck, withCheck, withCheck],
+      name: "Відеопояснення від вчителя та аудіоматеріали",
+      values: [withOut, withCheck, withCheck],
     },
     {
-      name: "Персоналізовані додаткові матеріали",
-      values: [withOut, withOut, withCheck, withCheck],
+      name: "Щомісячний трекер прогресу",
+      values: [withOut, withCheck, withCheck],
+    },
+    {
+      name: "Індивідуальне заняття з викладачем",
+      values: [
+        withOut,
+        withOut,
+        <span key="smart-individual" className="pricing-table-cell-text">
+          1 р/місяць
+        </span>,
+      ],
     },
     {
       name: "Розмовні клуби",
-      values: [withOut, "2 р/місяць", "3 р/місяць", "4 р/місяць"],
+      values: [
+        withOut,
+        withOut,
+        <span key="smart-clubs" className="pricing-table-cell-text">
+          2 р/місяць
+        </span>,
+      ],
     },
-    {
-      name: "Індивідуальні консультації",
-      values: [withOut, withOut, withCheck, withCheck],
-    },
-    {
-      name: "Розгорнутий аналіз досягнень",
-      values: [withOut, withOut, withCheck, withCheck],
-    },
-    {
-      name: "Участь у літній програмі (-50%)",
-      values: [withOut, withOut, withOut, withCheck],
-    },
-    { name: "Додаткові бонуси", values: [withOut, "-3%", "-7%", "-10%"] },
   ];
 
   return (
