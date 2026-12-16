@@ -10,6 +10,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const pathname = usePathname();
   const isAdults = pathname === "/forAdults";
   const isTestPage = pathname.startsWith("/testPage");
+  const isHeroPage =
+    pathname === "/" || pathname === "/forSchoolchildren";
 
   return (
     <html lang="uk">
@@ -17,7 +19,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <GoogleAds />
         <TestProvider>
           {!isTestPage && <Header />}
-          <main className="content-container">{children}</main>
+          <main
+            className={`content-container${
+              !isTestPage && !isHeroPage ? " content-with-fixed-header" : ""
+            }`}
+          >
+            {children}
+          </main>
           {!isAdults && !isTestPage && <Footer background={true} />}
         </TestProvider>
       </body>

@@ -1,4 +1,4 @@
-"use client"; // бо використовуємо useState та useEffect
+"use client";
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
@@ -10,6 +10,7 @@ export default function Header() {
   const router = useRouter();
   const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
 
   const headerLinks = [
     { name: "Головна", path: "/" },
@@ -20,6 +21,9 @@ export default function Header() {
     { name: "Розмовні клуби", path: "/ourClubs" },
     { name: "Блог", path: "/blog" },
   ];
+
+  const isHeroPage =
+    pathname === "/" || pathname === "/forSchoolchildren";
 
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
@@ -35,76 +39,115 @@ export default function Header() {
       }
     };
 
-    if (isMenuOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "auto";
-    }
+    document.body.style.overflow = isMenuOpen ? "hidden" : "";
 
     document.addEventListener("mousedown", handleClickOutside);
     return () => {
       document.removeEventListener("mousedown", handleClickOutside);
+      document.body.style.overflow = "";
     };
   }, [isMenuOpen]);
-  const [layoutForHeader, setLayoutForHeader] = useState("desktop");
 
   useEffect(() => {
-    if (typeof window !== "undefined") {
-      const updateLayout = () => {
-        if (window.innerWidth < 768) {
-          setLayoutForHeader("mobile");
-        } else {
-          setLayoutForHeader("desktop");
-        }
-      };
-
-      updateLayout();
-      window.addEventListener("resize", updateLayout);
-      return () => window.removeEventListener("resize", updateLayout);
-    }
+    const onScroll = () => setIsScrolled(window.scrollY > 16);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
-  const isMobile = layoutForHeader === "mobile";
+
+  useEffect(() => {
+    setIsMenuOpen(false);
+  }, [pathname]);
+
+  const goToSignup = () => {
+    setIsMenuOpen(false);
+    const target = document.getElementById("free-lessons");
+    if (target) {
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    router.push("/#free-lessons");
+  };
+
   return (
-    <div
-      className={`header-container ${
-        pathname === "/" || pathname === "/forSchoolchildren"
-          ? "header-transparent"
-          : ""
-      }`}
-    >
-      <div className="header-logo-container" onClick={() => router.push("/")}>
-        <Image
-          src="/assets/logo.png"
-          alt="Logo"
-          width={74}
-          height={74}
-          className="header-logo"
+    <>
+      {isMenuOpen ? (
+        <div
+          className="header-overlay"
+          onClick={() => setIsMenuOpen(false)}
+          aria-hidden
         />
-        <img
-          src="/assets/logo_title.png"
-          alt=""
-          className="header-logo-title"
-        />
-      </div>
+      ) : null}
+      <header
+        className={[
+          "header-container",
+          isHeroPage ? "header-transparent" : "header-solid",
+          isScrolled || isMenuOpen ? "header-scrolled" : "",
+          isMenuOpen ? "header-menu-open" : "",
+        ]
+          .filter(Boolean)
+          .join(" ")}
+      >
+        <div
+          className="header-logo-container"
+          onClick={() => router.push("/")}
+          role="link"
+          tabIndex={0}
+          onKeyDown={(e) => {
+            if (e.key === "Enter") router.push("/");
+          }}
+        >
+          <Image
+            src="/assets/logo.png"
+            alt="New Study Line"
+            width={74}
+            height={74}
+            className="header-logo"
+            priority
+          />
+          <img
+            src="/assets/logo_title.png"
+            alt=""
+            className="header-logo-title"
+          />
+        </div>
 
-      <div className="hamburger" onClick={() => setIsMenuOpen(!isMenuOpen)}>
-        <img src="/assets/elements/menu.png" alt="Меню" />
-      </div>
+        <button
+          type="button"
+          className={`hamburger ${isMenuOpen ? "open" : ""}`}
+          onClick={() => setIsMenuOpen(!isMenuOpen)}
+          aria-label={isMenuOpen ? "Закрити меню" : "Відкрити меню"}
+          aria-expanded={isMenuOpen}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
 
-      <div className={`header-links ${isMenuOpen ? "open" : ""}`}>
-        {headerLinks.map((link, index) => (
-          <Link
-            key={index}
-            href={link.path}
-            className={pathname === link.path ? "active" : ""}
-            onClick={() => setIsMenuOpen(false)}
+        <nav className={`header-links ${isMenuOpen ? "open" : ""}`}>
+          {headerLinks.map((link) => (
+            <Link
+              key={link.path}
+              href={link.path}
+              className={pathname === link.path ? "active" : ""}
+              onClick={() => setIsMenuOpen(false)}
+            >
+              {link.name}
+            </Link>
+          ))}
+          <button
+            type="button"
+            className="header-btn header-btn-mobile"
+            onClick={goToSignup}
           >
-            {link.name}
-          </Link>
-        ))}
-      </div>
+            ЗАПИСАТИСЯ
+          </button>
+        </nav>
 
-      <div className="header-btn">ЗАПИСАТИСЯ</div>
-    </div>
+        <button type="button" className="header-btn header-btn-desktop" onClick={goToSignup}>
+          ЗАПИСАТИСЯ
+        </button>
+      </header>
+    </>
   );
 }

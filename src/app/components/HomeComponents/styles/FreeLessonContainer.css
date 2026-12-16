@@ -64,6 +64,19 @@
   letter-spacing: 1px;
   color: #ffffff;
   cursor: pointer;
+  transition:
+    transform 0.25s cubic-bezier(0.32, 0.72, 0, 1),
+    background-color 0.25s ease,
+    box-shadow 0.25s ease;
+  box-shadow: 0 8px 20px rgba(174, 136, 173, 0.28);
+}
+.home-free-lessons-form-btn:hover {
+  background-color: #9a7399;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(174, 136, 173, 0.36);
+}
+.home-free-lessons-form-btn:active {
+  transform: scale(0.98);
 }
 .home-free-lessons-form-btn-text {
   color: #484848;
