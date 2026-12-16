@@ -2,9 +2,11 @@
   background-color: #ffffff;
   height: auto;
   width: 100%;
+  max-width: 100%;
   padding: 40px 60px 60px 120px;
   position: relative;
   box-sizing: border-box;
+  overflow-x: clip;
 }
 
 .prepare-for-exams-banner-top {

@@ -187,6 +187,17 @@
   display: flex;
   gap: 20px;
 }
+@media (max-width: 1400px) {
+  .home-main-banner-container {
+    margin: 30px 40px 40px 60px;
+  }
+  .home-main-banner-img {
+    width: min(520px, 48vw);
+  }
+  .home-main-banner-p {
+    width: min(520px, 100%);
+  }
+}
 @media (max-width: 768px) {
   .home-main-banner-container {
     justify-content: flex-start;

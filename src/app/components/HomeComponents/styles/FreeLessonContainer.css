@@ -21,6 +21,13 @@
   display: flex;
   margin: 0 200px 0 220px;
   gap: 80px;
+  max-width: 100%;
+}
+@media (max-width: 1400px) {
+  .home-free-lessons-content {
+    margin: 0 40px 0 60px;
+    gap: 40px;
+  }
 }
 .home-free-lessons-text {
   font-family: Unbounded;
