@@ -3,8 +3,6 @@ import { useEffect, useState } from "react";
 
 import "./styles/SchoolchildrenBanner.css";
 import HighlightedTextWithDots from "../HomeComponents/styledComponents/HighlightedTextWithDots";
-import HighlightedText from "../HomeComponents/styledComponents/HighlightedText";
-import { div } from "framer-motion/client";
 export default function SchoolchildrenBanner() {
   const links = [
     {
@@ -63,11 +61,14 @@ export default function SchoolchildrenBanner() {
         </div>
         <div className="schoolchildren-banner-right-text-item schoolchildren-banner-right-text-item-price">
           <span className="schoolchildren-banner-price-label">
-            Одне заняття
+            <span className="schoolchildren-banner-price-label-line">Одне</span>
+            <span className="schoolchildren-banner-price-label-line">
+              заняття
+            </span>
           </span>
-          <span className="schoolchildren-banner-price-value">
-            від <strong>340</strong> грн
-          </span>
+          <span className="schoolchildren-banner-price-from">від</span>
+          <strong className="schoolchildren-banner-price-amount">340</strong>
+          <span className="schoolchildren-banner-price-currency">грн</span>
         </div>
       </div>
       <button
@@ -84,7 +85,7 @@ export default function SchoolchildrenBanner() {
           }
         }}
       >
-        Дізнатися більше
+        {isMobile ? "Дізнатися" : "Дізнатися більше"}
       </button>
     </div>
   );
