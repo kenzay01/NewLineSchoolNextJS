@@ -72,23 +72,28 @@
   border-radius: 13.6px;
 }
 .schoolchildren-banner-right-text-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
   width: 100%;
-  padding: 0 170px 0 40px;
+  padding: 0 40px 0 40px;
+  gap: 16px;
 }
 .schoolchildren-banner-right-text-btn {
   border-radius: 14px;
-  padding: 4px 6px;
+  padding: 8px 14px;
   border: none;
   font-family: Unbounded;
   font-weight: 600;
   font-size: 14px;
-  text-decoration: underline;
+  text-decoration: none;
   background-color: #fce696;
   color: #484848cf;
   cursor: pointer;
+  justify-self: center;
+}
+.schoolchildren-banner-right-text-container > .schoolchildren-banner-right-text-item-price {
+  justify-self: end;
 }
 .schoolchildren-banner-right-text {
   display: flex;
@@ -200,6 +205,10 @@
     align-items: flex-end;
     width: 100%;
     gap: 12px;
+    padding: 0;
+  }
+  .schoolchildren-banner-right-text-container > .schoolchildren-banner-right-text-item-price {
+    justify-self: auto;
   }
   .schoolchildren-banner-right-text-btn {
     border-radius: 14px;

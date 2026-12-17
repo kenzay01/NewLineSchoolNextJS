@@ -50,6 +50,18 @@ export default function SchoolchildrenBanner() {
       })}
     </div>
   );
+  const pricePlaque = (
+    <div className="schoolchildren-banner-right-text-item schoolchildren-banner-right-text-item-price">
+      <span className="schoolchildren-banner-price-label">
+        <span className="schoolchildren-banner-price-label-line">Одне</span>
+        <span className="schoolchildren-banner-price-label-line">заняття</span>
+      </span>
+      <span className="schoolchildren-banner-price-from">від</span>
+      <strong className="schoolchildren-banner-price-amount">340</strong>
+      <span className="schoolchildren-banner-price-currency">грн</span>
+    </div>
+  );
+
   const bannerRightText = (
     <div className="schoolchildren-banner-right-text-container">
       <div className="schoolchildren-banner-right-text">
@@ -59,17 +71,7 @@ export default function SchoolchildrenBanner() {
         <div className="schoolchildren-banner-right-text-item">
           Онлайн/Офлайн заняття
         </div>
-        <div className="schoolchildren-banner-right-text-item schoolchildren-banner-right-text-item-price">
-          <span className="schoolchildren-banner-price-label">
-            <span className="schoolchildren-banner-price-label-line">Одне</span>
-            <span className="schoolchildren-banner-price-label-line">
-              заняття
-            </span>
-          </span>
-          <span className="schoolchildren-banner-price-from">від</span>
-          <strong className="schoolchildren-banner-price-amount">340</strong>
-          <span className="schoolchildren-banner-price-currency">грн</span>
-        </div>
+        {isMobile ? pricePlaque : null}
       </div>
       <button
         className="schoolchildren-banner-right-text-btn"
@@ -87,6 +89,7 @@ export default function SchoolchildrenBanner() {
       >
         {isMobile ? "Дізнатися" : "Дізнатися більше"}
       </button>
+      {!isMobile ? pricePlaque : null}
     </div>
   );
 
